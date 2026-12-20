@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>My profile and favourite colours</h2>
+    <p id="profile"></p>
+    <p id="pet"></p>
+    <p id="favcolor"></p>
+    <p id="before"></p>
+    <p id="after"></p>
+    <script>
+        var student = {
+            name: "Riya",
+            age: "12",
+            grade: "7",
+            hobby: "Drawing",
+            favsport: "Cricket"
+        };
+      var colors = ["White","black","Red","Green","Blue"];
+      document.getElementById("Profile").innerHTML = "Name: " +
+      student.name + " | Favourite Sport: " + student["favsport"];
+      document.getElementById("pet").innerHTML = "Pet: " + student.pet;
+      document.getElementById("favcolor").innerHTML  = "My favourite color is " + colors[3];
+document.getElementById("Before").innerHTML = "Before pop: " + colors.join(" * ") + " ("+
+ colors.length +" colors)";
+  document.getElementById("After").innerHTML = "After pop: " + colors.join(" * ") + " ("+
+ colors.length +" colors)";
+document.getElementById
+    </script>("Random").innerHTML = "Random color: " + colors[Math.floor(Math.Random()
+    * colors.length)];
+    Name:Riya | Favourite Sport: Cricket
+    Pet:Undefined
+    My favourite color is green
+    Before Pop: white * black * red * green * blue (
+        5 colors
+    )
+    After pop: white * black * red * green (4 colors)
+</body>
+</html>
